@@ -1,0 +1,16 @@
+import turtle
+
+# Create screen object
+screen = turtle.Screen()
+
+# Set screen size
+screen.setup(width=800, height=600)
+
+# Set window title
+screen.title("Turtle Graphics Window")
+
+# Optional: background color
+screen.bgcolor("lightblue")
+
+# Keep window open
+turtle.done()
